@@ -15,15 +15,17 @@
 
 :root {
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  color: #292b29;
-  background: #292c2b;
+  color: #2a2a2a;
+  background: #2b2b2b;
   color-scheme: light;
-  --ink: #30332f;
-  --ink-soft: #53564f;
-  --phosphor: #9bdfc9;
-  --glass-label: #8fa99e;
-  --ghost: #1b302b;
-  --metal: #c3c4bd;
+  --ink: #323232;
+  --ink-soft: #555555;
+  --phosphor: #50d9ff;
+  --phosphor-glow: #00bfff;
+  --amber: #ff9a42;
+  --glass-label: #42cbed;
+  --ghost: #071318;
+  --metal: #c3c3c3;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -65,11 +67,11 @@ select {
   outline-offset: 5px;
 }
 :focus-visible {
-  outline: 2px solid #425e50;
+  outline: 2px solid #575757;
 }
 ::selection {
-  background: #aac7b5;
-  color: #14261e;
+  background: #c0c0c0;
+  color: #222222;
 }
 fieldset {
   min-width: 0;
@@ -98,7 +100,7 @@ h2 {
   top: -100px;
   left: 20px;
   padding: 12px;
-  background: #d8d9d1;
+  background: #d8d8d8;
   z-index: 10;
 }
 .skip-link:focus {
@@ -114,7 +116,7 @@ h2 {
   display: flex;
   justify-content: space-between;
   gap: 24px;
-  color: #b1b6ac;
+  color: #b4b4b4;
   font-size: 12px;
 }
 .page-caption {
@@ -126,18 +128,18 @@ h2 {
 }
 .page-caption span:first-child {
   line-height: 1.5;
-  color: #d3d7cf;
+  color: #d6d6d6;
 }
 .receiver {
   position: relative;
-  filter: drop-shadow(0 28px 24px #11161270);
+  filter: drop-shadow(0 28px 24px #15151570);
 }
 .cabinet-top {
   height: 27px;
   margin: 0 7px;
-  background: linear-gradient(#4e514c, #363a35);
+  background: linear-gradient(#505050, #393939);
   border-radius: 5px 5px 0 0;
-  border-top: 1px solid #74766e;
+  border-top: 1px solid #757575;
   overflow: hidden;
 }
 .vents {
@@ -145,45 +147,32 @@ h2 {
   height: 15px;
   margin: 4px 7% 0 auto;
   transform: skewX(-28deg);
-  background: repeating-linear-gradient(90deg, #1d211e 0 3px, transparent 3px 9px);
+  background: repeating-linear-gradient(90deg, #202020 0 3px, transparent 3px 9px);
   opacity: 0.7;
 }
 .faceplate {
   position: relative;
   padding: 33px 42px 0;
   border-radius: 3px;
-  border: 1px solid #d6d7cd;
+  border: 1px solid #c9cbcc;
   background:
-    repeating-linear-gradient(0deg, #ffffff08 0 1px, #343b3006 1px 2px, transparent 2px 4px),
-    linear-gradient(100deg, #b4b7ae, #d8d9d0 26%, #c7c8c0 56%, #b4b7ae 100%);
+    linear-gradient(
+      94deg,
+      transparent 7%,
+      #ffffff2b 17%,
+      transparent 25%,
+      #00000008 42%,
+      #ffffff20 52%,
+      transparent 60%,
+      #0000000d 77%,
+      #ffffff1c 88%,
+      transparent 96%
+    ),
+    repeating-linear-gradient(0deg, #ffffff0d 0 1px, #10121408 1px 2px, transparent 2px 4px),
+    linear-gradient(180deg, #c5c7c7, #b2b4b4 55%, #a5a7a7);
   box-shadow:
-    inset 0 2px 1px #f6f7eb,
-    inset 0 -3px 2px #777d70;
-}
-.chassis-screw {
-  position: absolute;
-  top: 20px;
-  width: 7px;
-  height: 7px;
-  background: linear-gradient(145deg, #daddd2, #73796c);
-  border-radius: 50%;
-  box-shadow: 0 1px 2px #424b3a90;
-}
-.chassis-screw::after {
-  content: '';
-  position: absolute;
-  left: 1px;
-  top: 3px;
-  width: 5px;
-  height: 1px;
-  background: #58604e;
-  transform: rotate(-28deg);
-}
-.screw-left {
-  left: 13px;
-}
-.screw-right {
-  right: 13px;
+    inset 0 2px 1px #f0f2f2,
+    inset 0 -3px 2px #717475;
 }
 .receiver-header {
   display: flex;
@@ -222,15 +211,15 @@ h2 {
   display: flex;
   gap: 5px;
   padding: 4px;
-  background: #a2a79b;
+  background: #a5a5a5;
   border-radius: 2px;
   box-shadow:
-    inset 0 1px 3px #4e574c55,
-    0 1px #f3f4e9;
+    inset 0 1px 3px #54545455,
+    0 1px #f3f3f3;
 }
 .function-selector a {
   text-decoration: none;
-  color: #34392f;
+  color: #373737;
   padding: 9px 15px;
   font-size: 10px;
   text-transform: uppercase;
@@ -239,30 +228,32 @@ h2 {
   border-radius: 1px;
 }
 .function-selector a[aria-current='page'] {
-  background: linear-gradient(#e4e5db, #bfc3b6);
+  background: linear-gradient(#e4e4e4, #c1c1c1);
   box-shadow:
-    0 1px 3px #3a443955,
-    inset 0 1px #f7f8ed;
+    0 1px 3px #41414155,
+    inset 0 1px #f7f7f7;
 }
 .function-selector a:hover {
-  background-color: #ced1c5;
+  background-color: #cfcfcf;
 }
 .display-bezel {
-  padding: 8px;
-  background: linear-gradient(145deg, #747a6e, #eceee1 51%, #7c8374);
-  border-radius: 4px;
-  box-shadow: 0 1px 0 #f2f3e6;
+  padding: 5px;
+  background: #141719;
+  border-radius: 2px;
+  box-shadow:
+    inset 0 1px 3px #000000c0,
+    0 1px 0 #e9ecec;
 }
 .vfd-glass {
   overflow: hidden;
   padding: 24px 32px 20px;
-  border: 5px solid #252e26;
-  border-radius: 2px;
-  background: linear-gradient(115deg, #ffffff03, transparent 43%), #101c18;
-  box-shadow:
-    inset 0 5px 14px #050e0a,
-    0 1px 1px #1c261b;
+  border: 1px solid #060708;
+  border-radius: 1px;
+  background: #020304;
+  box-shadow: inset 0 3px 10px #000000;
   color: var(--glass-label);
+  text-shadow: 0 0 5px #00bfff59;
+  color-scheme: dark;
 }
 .display-topline,
 .display-bottomline {
@@ -276,20 +267,24 @@ h2 {
 }
 .display-status {
   display: flex;
-  gap: 9px;
+  gap: 7px;
   align-items: center;
+  padding: 3px 6px;
+  border: 1px solid #8a451c;
+  color: var(--amber);
+  text-shadow: 0 0 6px #ff7b2280;
 }
 .status-lamp,
 .power-lamp {
   display: inline-block;
   width: 5px;
   height: 5px;
-  background: #4a5548;
+  background: #46494a;
   border-radius: 50%;
 }
 .status-lamp.on {
-  background: var(--phosphor);
-  box-shadow: 0 0 5px #9bdfc950;
+  background: var(--amber);
+  box-shadow: 0 0 7px #ff7b2290;
 }
 .display-readings {
   display: grid;
@@ -315,11 +310,15 @@ h2 {
 }
 .ghost {
   color: var(--ghost);
+  text-shadow: none;
   user-select: none;
 }
 .phosphor {
   color: var(--phosphor);
-  text-shadow: 0 0 7px #a6ebce30;
+  text-shadow:
+    0 0 3px #00cfff99,
+    0 0 12px #00bfff80,
+    0 0 24px #00bfff33;
 }
 .note-digit {
   font-family: 'VFD14', monospace;
@@ -378,7 +377,8 @@ h2 {
 }
 .scale-zero {
   position: relative;
-  color: var(--phosphor);
+  color: var(--amber);
+  text-shadow: 0 0 6px #ff7b2280;
 }
 .scale-zero::before {
   content: '';
@@ -387,25 +387,49 @@ h2 {
   height: 6px;
   left: 50%;
   top: -12px;
-  background: var(--phosphor);
+  background: var(--amber);
+  box-shadow: 0 0 5px #ff7b2270;
 }
 .tuning-meter {
   display: grid;
   grid-template-columns: repeat(41, 1fr);
   gap: 4px;
-  height: 20px;
+  height: 22px;
+  align-items: center;
+  background: linear-gradient(#126985, #126985) center / 100% 1px no-repeat;
 }
 .tuning-segment {
-  background: #24382f;
-  border-radius: 1px;
+  width: 1px;
+  height: 9px;
+  justify-self: center;
+  background: #187590;
+  border-radius: 0;
+}
+.tuning-segment:nth-child(5n + 1) {
+  height: 17px;
+  background: #299dbd;
 }
 .tuning-segment.center {
-  background: #5e8d79;
+  width: 2px;
+  height: 22px;
+  background: #673814;
+}
+.tuning-segment.lit {
+  width: 3px;
+  height: 22px;
 }
 .tuning-segment.lit,
 .level-meter .lit {
   background: var(--phosphor);
-  box-shadow: 0 0 5px #9bdfc930;
+  box-shadow:
+    0 0 4px #00cfff90,
+    0 0 10px #00bfff55;
+}
+.tuning-segment.center.lit {
+  background: var(--amber);
+  box-shadow:
+    0 0 5px #ff7b22a0,
+    0 0 12px #ff7b2255;
 }
 .scale-legends {
   display: flex;
@@ -428,11 +452,12 @@ h2 {
 .display-bottomline {
   margin-top: 23px;
   padding-top: 15px;
-  border-top: 1px solid #34473c;
+  border-top: 1px solid #11242c;
   font-size: 9px;
 }
 .display-bottomline b {
-  color: var(--phosphor);
+  color: var(--amber);
+  text-shadow: 0 0 6px #ff7b2280;
   font-family: ui-monospace, monospace;
   font-weight: 400;
   margin-left: 8px;
@@ -450,10 +475,11 @@ h2 {
   gap: 2px;
 }
 .level-meter span {
-  background: #2b4035;
+  background: #0a1c23;
 }
 .level-meter .lit.peak {
-  background: #e4ad71;
+  background: var(--amber);
+  box-shadow: 0 0 7px #ff7b2270;
 }
 .control-rail {
   display: grid;
@@ -482,12 +508,12 @@ h2 {
   gap: 10px;
   width: 78px;
   height: 47px;
-  border: 1px solid #7a8171;
+  border: 1px solid #7e7e7e;
   border-radius: 2px;
-  background: linear-gradient(#d7dad0, #b0b6a6);
+  background: linear-gradient(#d9d9d9, #b4b4b4);
   box-shadow:
-    0 3px 3px #515a4340,
-    inset 0 1px #f6f8e9;
+    0 3px 3px #56565640,
+    inset 0 1px #f6f6f6;
   font-size: 11px;
   font-weight: 700;
   text-transform: uppercase;
@@ -495,28 +521,28 @@ h2 {
   transition: box-shadow 0.15s;
 }
 .power-button:hover {
-  background: linear-gradient(#e5e8dd, #b8beaf);
+  background: linear-gradient(#e7e7e7, #bcbcbc);
 }
 .power-button[aria-pressed='true'] {
-  box-shadow: inset 0 2px 4px #4e57434f;
-  background: #b2b9a9;
+  box-shadow: inset 0 2px 4px #5454544f;
+  background: #b6b6b6;
 }
 .power-lamp {
   width: 6px;
   height: 6px;
-  box-shadow: inset 0 1px 2px #12221670;
+  box-shadow: inset 0 1px 2px #1e1e1e70;
 }
 .power-lamp.on {
-  background: #526f3c;
-  box-shadow: 0 0 3px #8fba68;
+  background: #ff8c32;
+  box-shadow: 0 0 5px #ff7b2280;
 }
 .power-control .control-detail {
   margin-top: 12px;
 }
 .input-selector {
   padding: 0 34px;
-  border-left: 1px solid #9ba18f;
-  border-right: 1px solid #9ba18f;
+  border-left: 1px solid #9e9e9e;
+  border-right: 1px solid #9e9e9e;
 }
 .input-selector legend {
   float: left;
@@ -526,13 +552,13 @@ h2 {
   width: 100%;
   height: 39px;
   padding: 0 28px 0 11px;
-  color: #333a2f;
-  border: 1px solid #8b9480;
+  color: #383838;
+  border: 1px solid #919191;
   border-radius: 2px;
-  background-color: #c6ccbd;
+  background-color: #cacaca;
   box-shadow:
-    inset 0 1px 3px #79866c30,
-    0 1px #e5e9dc;
+    inset 0 1px 3px #81818130,
+    0 1px #e7e7e7;
   font-size: 12px;
 }
 .input-meta {
@@ -553,7 +579,7 @@ h2 {
   text-underline-offset: 3px;
 }
 .text-button:hover {
-  color: #172b1c;
+  color: #262626;
 }
 .text-button:disabled {
   opacity: 0.65;
@@ -582,7 +608,7 @@ h2 {
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  background: repeating-conic-gradient(from -135deg, #5c6453 0deg 1deg, transparent 1deg 19.3deg);
+  background: repeating-conic-gradient(from -135deg, #616161 0deg 1deg, transparent 1deg 19.3deg);
   mask: radial-gradient(transparent 66%, #121212 67%);
   clip-path: polygon(0 0, 100% 0, 100% 88%, 65% 66%, 35% 66%, 0 88%);
 }
@@ -591,21 +617,22 @@ h2 {
   inset: 9px;
   border-radius: 50%;
   background:
-    repeating-radial-gradient(circle at center, transparent 0 1px, #ffffff11 1px 2px),
+    repeating-radial-gradient(circle at center, transparent 0 1px, #ffffff16 1px 2px),
     conic-gradient(
       from 10deg,
-      #d9dcd4,
-      #a6aea0 55deg,
-      #e5e8de 100deg,
-      #b6beb0 160deg,
-      #e2e6dc 230deg,
-      #9ba793 290deg,
-      #d9dcd4
+      #e2e5e6,
+      #848a8d 55deg,
+      #f0f2f2 100deg,
+      #a8afb2 160deg,
+      #e7ebec 230deg,
+      #777f83 290deg,
+      #e2e5e6
     );
-  border: 1px solid #959f88;
+  border: 1px solid #737a7e;
   box-shadow:
-    2px 5px 5px #404c3445,
-    inset 0 0 0 2px #eff1e133;
+    0 0 0 2px #34383a,
+    2px 5px 5px #00000060,
+    inset 0 0 0 2px #f2f4f480;
 }
 .metal-dial span {
   position: absolute;
@@ -619,7 +646,7 @@ h2 {
   height: 13px;
   top: 0;
   left: calc(50% - 1px);
-  background: #3e4b33;
+  background: #474747;
 }
 .dial-input {
   position: absolute;
@@ -631,7 +658,7 @@ h2 {
   cursor: ew-resize;
 }
 .dial-assembly:has(:focus-visible) {
-  outline: 2px solid #425e50;
+  outline: 2px solid #575757;
   outline-offset: 3px;
   border-radius: 50%;
 }
@@ -652,10 +679,10 @@ h2 {
   width: 78px;
   padding: 2px 0;
   border: 0;
-  border-bottom: 1px solid #8c977f;
+  border-bottom: 1px solid #939393;
   border-radius: 0;
   background: none;
-  color: #303c29;
+  color: #383838;
   font-family: ui-monospace, monospace;
   font-size: 23px;
   font-weight: 500;
@@ -674,16 +701,16 @@ h2 {
   align-items: baseline;
   margin: 22px 0 0;
   padding: 16px 0 17px;
-  border-top: 1px solid #a1a894;
+  border-top: 1px solid #a5a5a5;
   font-size: 11px;
   line-height: 1.6;
-  color: #48513f;
+  color: #4e4e4e;
 }
 .note-marker {
   width: 4px;
   height: 4px;
   flex-shrink: 0;
-  border: 1px solid #67745b;
+  border: 1px solid #6f6f6f;
   transform: rotate(45deg);
 }
 .operating-note[role='alert'] {
@@ -695,19 +722,19 @@ h2 {
   gap: 16px;
   margin: 0 -42px;
   padding: 12px 42px 14px;
-  background: #6c775510;
-  border-top: 1px solid #a2a98f;
+  background: #72727210;
+  border-top: 1px solid #a6a6a6;
   font-size: 8px;
   text-transform: uppercase;
   letter-spacing: 0.13em;
-  color: #525d43;
+  color: #595959;
 }
 .cabinet-bottom {
   height: 14px;
   margin: 0 5px;
-  background: linear-gradient(#555d4c, #30372a 40%, #242b20);
+  background: linear-gradient(#5a5a5a, #353535 40%, #292929);
   border-radius: 0 0 4px 4px;
-  border-bottom: 1px solid #424d36;
+  border-bottom: 1px solid #494949;
 }
 .cabinet-bottom::before,
 .cabinet-bottom::after {
@@ -716,7 +743,7 @@ h2 {
   bottom: -7px;
   width: 52px;
   height: 8px;
-  background: #171d15;
+  background: #1b1b1b;
   border-radius: 0 0 3px 3px;
 }
 .cabinet-bottom::before {
@@ -742,11 +769,11 @@ h2 {
 }
 .toast {
   padding: 12px 18px;
-  color: #d8e4d2;
-  background: #35402d;
+  color: #e0e0e0;
+  background: #3c3c3c;
   border-radius: 3px;
   font-size: 12px;
-  box-shadow: 0 4px 18px #10160c44;
+  box-shadow: 0 4px 18px #14141444;
 }
 /* The waveform route shares the same glass and metal, including its honest empty state. */
 .waveform-heading {
@@ -776,9 +803,10 @@ h2 {
 }
 .waveform-line {
   stroke: var(--phosphor);
+  filter: drop-shadow(0 0 3px #00bfff99);
 }
 .waveform-grid {
-  stroke: #31463a;
+  stroke: #11242c;
 }
 .waveform-empty {
   text-align: center;
@@ -796,7 +824,7 @@ h2 {
   max-width: 48ch;
   font-size: 12px;
   line-height: 1.6;
-  color: #48513f;
+  color: #4e4e4e;
 }
 .waveform-upload {
   min-width: 115px;
@@ -964,11 +992,11 @@ h2 {
     grid-column: 1 / -1;
     grid-row: 2;
     border: 0;
-    border-top: 1px solid #a1a894;
+    border-top: 1px solid #a5a5a5;
     padding: 20px 0 0;
   }
   .reference-control {
-    border-left: 1px solid #9ba18f;
+    border-left: 1px solid #9e9e9e;
     padding-left: 24px;
     justify-self: stretch;
   }
@@ -1018,6 +1046,22 @@ h2 {
   }
 }
 @media (forced-colors: active) {
+  .vfd-glass,
+  .vfd-glass * {
+    text-shadow: none;
+    box-shadow: none;
+  }
+  .display-status,
+  .display-bottomline b,
+  .scale-zero {
+    color: CanvasText;
+  }
+  .tuning-segment.center.lit {
+    background: Highlight;
+  }
+  .waveform-line {
+    filter: none;
+  }
   .ghost {
     visibility: hidden;
   }

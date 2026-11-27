@@ -18,8 +18,6 @@ export default function App() {
           <div className="vents" />
         </div>
         <div className="faceplate">
-          <span className="chassis-screw screw-left" aria-hidden="true" />
-          <span className="chassis-screw screw-right" aria-hidden="true" />
           <header className="receiver-header">
             <div className="brand">
               <h1>TALO TUNER</h1>
